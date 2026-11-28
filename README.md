@@ -1,6 +1,6 @@
 <h1 align="center">Smart Lab Guardian</h1>
 <p align="center">
-  <img src="proimages/circuit.png" width="500"
+  <img src="proimages/block.png" width="500"
 </p>
 
 ## 🔷 System Block Diagram
