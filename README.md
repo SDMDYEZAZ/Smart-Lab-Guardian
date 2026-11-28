@@ -1,4 +1,4 @@
-<h1 align="center">Smart Lab Guardian</h1>
+<h1 align="center">Block Diagram</h1>
 <p align="center">
   <img src="proimages/block.png" width="500"
 </p>
