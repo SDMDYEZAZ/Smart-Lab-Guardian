@@ -1,0 +1,12 @@
+.\smart_lab_guardian.o: smart_lab_guardian.c
+.\smart_lab_guardian.o: types.h
+.\smart_lab_guardian.o: flag.h
+.\smart_lab_guardian.o: lab.h
+.\smart_lab_guardian.o: kpm.h
+.\smart_lab_guardian.o: lcd.h
+.\smart_lab_guardian.o: C:\Keil\ARM\Inc\Philips\LPC214X.H
+.\smart_lab_guardian.o: defines.h
+.\smart_lab_guardian.o: lcd_defines.h
+.\smart_lab_guardian.o: delay.h
+.\smart_lab_guardian.o: ir_defines.h
+.\smart_lab_guardian.o: ir.h

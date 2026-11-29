@@ -1,0 +1,17 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\smart_lab_guardian.o"
+".\lab.o"
+".\delay.o"
+".\kpm.o"
+".\pwd.o"
+".\flag.o"
+".\ir.o"
+".\lcd.o"
+".\output.o"
+".\rtc.o"
+".\ext_int.o"
+--strict --scatter ".\vecminpro.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\vecminpro.map" -o .\vecminpro.axf
