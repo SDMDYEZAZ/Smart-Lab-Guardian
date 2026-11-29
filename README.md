@@ -1,4 +1,4 @@
-<h2 align="center">PROJECT OVERVIEW</h2>
+<h2 align="center">SMART LAB GUARDIAN</h2>
 
 <table align="center">
   <tr>
@@ -184,7 +184,7 @@ The keypad is interfaced with the LPC2148 microcontroller. When a key is pressed
   <tr>
     <td align="center">
       <b>LED</b><br>
-      <img src="proimages/led.png" width="350">
+      <img src="gifimages/led.png" width="350">
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
