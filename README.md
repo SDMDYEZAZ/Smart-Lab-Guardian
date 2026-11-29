@@ -59,9 +59,14 @@ The RTC module continuously maintains time and date information. The LPC2148 mic
 |==========================================================================|
 |==========================================================================|
 
-<p align="center">
-  <img src="gifimages/irreceiver.png" width="500"
-</p>
+<h1 align="center">TSOP1738 </h1>
+
+<table align="center">
+  <tr>
+    <td><img src="proimages/TSOP With Remote.png" width="400"></td>
+    <td><img src="proimages/TSOP1738 With Remote.png" width="400"></td>
+  </tr>
+</table>
 
 
 ## 📡 IR Receiver Module
@@ -87,9 +92,14 @@ When a button is pressed on the IR remote, it transmits an infrared signal. The 
 |==========================================================================|
 
 
-<p align="center">
-  <img src="proimages/lcd.png" width="500"
-</p>
+<h1 align="center">16X2 LCD DISPLAY</h1>
+
+<table align="center">
+  <tr>
+    <td><img src="proimages/LCD.png" width="400"></td>
+    <td><img src="proimages/Pin Connections of LCD.png" width="400"></td>
+  </tr>
+</table>
 
 ## 📟 16×2 Alphanumeric LCD Display
 
@@ -117,9 +127,14 @@ The LPC2148 microcontroller sends commands and data to the LCD to display the re
 |==========================================================================|
 
 
-<p align="center">
-  <img src="proimages/kpm.png" width="500"
-</p>
+<h1 align="center">4X4 KEYPAD MATRIX</h1>
+
+<table align="center">
+  <tr>
+    <td><img src="proimages/KPM.png" width="400"></td>
+    <td><img src="proimages/Pin Connections of KPM.png" width="400"></td>
+  </tr>
+</table>
 
 ## 🔢 4×4 Matrix Keypad (KPM)
 
@@ -175,9 +190,18 @@ The two LEDs are connected to the GPIO pins of the LPC2148 microcontroller throu
 |==========================================================================|
 
 
-<p align="center">
-  <img src="gifimages/buzzer.png" width="500"
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>Buzzer</b><br>
+      <img src="proimages/buzzer.pin" width="350">
+    </td>
+    <td align="center">
+      <b>Pin Connections</b><br>
+      <img src="proimages/Pin Connections of leds and buzzer.png" width="350">
+    </td>
+  </tr>
+</table>
 
 ## 🔔 Buzzer Alert System
 
@@ -203,10 +227,18 @@ The buzzer is connected to a GPIO output pin of the LPC2148 microcontroller. Whe
 |==========================================================================|
 |==========================================================================|
 
-
-<p align="center">
-  <img src="gifimages/pushbutton.png" width="500"
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>push button</b><br>
+      <img src="proimages/pushbutton.png" width="350">
+    </td>
+    <td align="center">
+      <b>Pin Connections</b><br>
+      <img src="proimages/Pin Connections of External Interrupts.png" width="350">
+    </td>
+  </tr>
+</table>
 
 ## 🔘 Dual Push Button Interface Using External Interrupts
 
