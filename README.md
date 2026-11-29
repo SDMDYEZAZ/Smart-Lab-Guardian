@@ -300,6 +300,9 @@ The main program checks the respective flags and performs the required operation
 - **Processing:** Interrupt Service Routines (ISR)
 - **Communication:** GPIO / External Interrupt Interface
 
+
+|==========================================================================|
+|==========================================================================|
 ## 💻 Flash Magic – Microcontroller Programming Tool
 
 Flash Magic is a Windows-based software tool used to program and flash firmware into NXP LPC microcontrollers such as LPC2148 through UART communication.
@@ -323,6 +326,9 @@ The embedded C program is developed and compiled using Keil µVision to generate
 Flash Magic is used to upload the compiled firmware into the LPC2148 microcontroller. It helps in programming, testing, and updating the project firmware during development.
 
 
+
+|==========================================================================|
+|==========================================================================|
 <h1 align="center">TOTAL CONNECTIONS</h1>
 <p align="center">
   <img src="proimages/Total Pin Connections.png" width="500">
