@@ -1,7 +1,17 @@
-<h1 align="center">Block Diagram</h1>
-<p align="center">
-  <img src="proimages/block.png" width="500"
-</p>
+<h2 align="center">PROJECT OVERVIEW</h2>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>Block Diagram</b><br>
+      <img src="proimages/block.png" width="450">
+    </td>
+    <td align="center">
+      <b>Components</b><br>
+      <img src="proimages/components.png" width="450">
+    </td>
+  </tr>
+</table>
 
 ## 🔷 System Block Diagram
 
@@ -21,11 +31,6 @@ The Smart Lab Guardian system is designed using the LPC2148 microcontroller as i
 - **Device 1 (LED1):** Indicates the status of the first controlled device.
 - **Device 2 (LED2):** Indicates the status of the second controlled device.
 - **Buzzer:** Provides audible alerts during emergency conditions.
-
-<h2 align="center">Components</h2>
-<p align="center">
-  <img src="proimages/components.png" width="500"
-</p>
 
 ### ⚙️ Working Principle
 The input devices send signals to the LPC2148 microcontroller. Based on the received inputs and programmed logic, the microcontroller processes the information and controls the LCD, LEDs, and buzzer accordingly. The RTC provides time-related information for system operations.
@@ -173,9 +178,20 @@ The keypad is interfaced with the LPC2148 microcontroller. When a key is pressed
 |==========================================================================|
 
 
-<p align="center">
-  <img src="gifimages/led.png" width="500"
-</p>
+<h2 align="center">LED</h2>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <b>LED</b><br>
+      <img src="proimages/led.png" width="350">
+    </td>
+    <td align="center">
+      <b>Pin Connections</b><br>
+      <img src="proimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
+    </td>
+  </tr>
+</table>
 
 ## 💡 Dual LED Indicator System
 
@@ -212,7 +228,7 @@ The two LEDs are connected to the GPIO pins of the LPC2148 microcontroller throu
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
-      <img src="gifimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
+      <img src="proimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
     </td>
   </tr>
 </table>
@@ -251,7 +267,7 @@ The buzzer is connected to a GPIO output pin of the LPC2148 microcontroller. Whe
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
-      <img src="gifimages/Pin%20Connections%20of%20External%20Interrupts.png" width="350">
+      <img src="proimages/Pin%20Connections%20of%20External%20Interrupts.png" width="350">
     </td>
   </tr>
 </table>
