@@ -323,7 +323,7 @@ The embedded C program is developed and compiled using Keil µVision to generate
 Flash Magic is used to upload the compiled firmware into the LPC2148 microcontroller. It helps in programming, testing, and updating the project firmware during development.
 
 
-##Total Pin connections 
+##**Total Pin connections** 
 <p align="center">
   <img src="proimages/Total Pin Connections.png" width="500">
 </p>
