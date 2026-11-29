@@ -39,7 +39,7 @@ The input devices send signals to the LPC2148 microcontroller. Based on the rece
 |==========================================================================|
 |==========================================================================|
 
-
+<h1 align="center">REAL TIME CLOCK</h1>
 <p align="center">
   <img src="gifimages/rtc.png" width="500"
 </p>
@@ -193,7 +193,7 @@ The keypad is interfaced with the LPC2148 microcontroller. When a key is pressed
   </tr>
 </table>
 
-## 💡 Dual LED Indicator System
+## 💡 Dual LED'S
 
 Two LEDs are used as visual indicators in the Smart Lab Guardian system. They provide visual feedback about the operating status and different system conditions.
 
@@ -323,7 +323,7 @@ The embedded C program is developed and compiled using Keil µVision to generate
 Flash Magic is used to upload the compiled firmware into the LPC2148 microcontroller. It helps in programming, testing, and updating the project firmware during development.
 
 
-## 🔌 Total Hardware Connections – LPC2148
+<h1 align="center">TOTAL CONNECTIONS</h1>
 <p align="center">
   <img src="proimages/Total Pin Connections.png" width="500">
 </p>
