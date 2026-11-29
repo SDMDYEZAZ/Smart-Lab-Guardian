@@ -228,7 +228,7 @@ The two LEDs are connected to the GPIO pins of the LPC2148 microcontroller throu
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
-      <img src="proimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
+      <img src="gifimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
     </td>
   </tr>
 </table>
@@ -267,7 +267,7 @@ The buzzer is connected to a GPIO output pin of the LPC2148 microcontroller. Whe
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
-      <img src="proimages/Pin%20Connections%20of%20External%20Interrupts.png" width="350">
+      <img src="gifimages/Pin%20Connections%20of%20External%20Interrupts.png" width="350">
     </td>
   </tr>
 </table>
