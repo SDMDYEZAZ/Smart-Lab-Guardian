@@ -188,7 +188,7 @@ The keypad is interfaced with the LPC2148 microcontroller. When a key is pressed
     </td>
     <td align="center">
       <b>Pin Connections</b><br>
-      <img src="proimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
+      <img src="gifimages/Pin%20Connections%20of%20leds%20and%20buzzer.png" width="350">
     </td>
   </tr>
 </table>
