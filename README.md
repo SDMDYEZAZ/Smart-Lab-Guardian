@@ -133,7 +133,7 @@ The LPC2148 microcontroller sends commands and data to the LCD to display the re
 
 **Display:** 16 Characters × 2 Lines
 
-**Communication:** 4-bit / 8-bit mode (based on circuit configuration)
+**Communication:** 8-bit mode 
 
 
 |==========================================================================|
@@ -203,6 +203,8 @@ Two LEDs are used as visual indicators in the Smart Lab Guardian system. They pr
 - Indicates different system operating conditions.
 - Controlled independently through the LPC2148 GPIO pins.
 - Provides quick visual feedback to the user.
+- led1 will be dev1
+- led2 will be dev2
 
 ### ⚙️ Working Principle
 The two LEDs are connected to the GPIO pins of the LPC2148 microcontroller through current-limiting resistors. Based on the programmed conditions and received inputs, the microcontroller controls each LED independently by switching it ON or OFF.
@@ -286,7 +288,7 @@ Two push buttons are interfaced with the LPC2148 microcontroller using external 
 ### ⚙️ Working Principle
 The two push buttons are connected to the external interrupt pins of the LPC2148 microcontroller. When a button is pressed, it generates an external interrupt request. The microcontroller executes the corresponding Interrupt Service Routine (ISR) and sets the appropriate software flag.
 
-- **Push Button 1 – RTC Edit:** Generates an external interrupt to activate RTC editing mode.
+- **Push Button 1 – RTC Edit and LAB EDIT:** Generates an external interrupt to activate RTC editing mode and LAB editing mode.
 - **Push Button 2 – Emergency:** Generates an external interrupt to trigger the emergency condition.
 
 The main program checks the respective flags and performs the required operations.
@@ -298,6 +300,33 @@ The main program checks the respective flags and performs the required operation
 - **Processing:** Interrupt Service Routines (ISR)
 - **Communication:** GPIO / External Interrupt Interface
 
+## 💻 Flash Magic – Microcontroller Programming Tool
+
+Flash Magic is a Windows-based software tool used to program and flash firmware into NXP LPC microcontrollers such as LPC2148 through UART communication.
+
+<p align="center">
+  <img src="proimages/flashmagic.png" width="500">
+</p>
+
+### 🔹 Features
+- Supports programming of LPC2148 microcontrollers.
+- Downloads compiled HEX files into flash memory.
+- Supports flash memory erasing before programming.
+- Provides firmware verification after programming.
+- Allows configuration of COM port and baud rate.
+- Simplifies firmware uploading and updating.
+
+### ⚙️ Working Principle
+The embedded C program is developed and compiled using Keil µVision to generate a HEX file. Flash Magic is then used to transfer this HEX file to the LPC2148 microcontroller through the UART interface. The existing flash memory can be erased before programming, and the programmed data can be verified to ensure successful firmware uploading.
+
+### 🔹 Role in Smart Lab Guardian
+Flash Magic is used to upload the compiled firmware into the LPC2148 microcontroller. It helps in programming, testing, and updating the project firmware during development.
+
+
+##Total Pin connections 
+<p align="center">
+  <img src="proimages/Total Pin Connections.png" width="500">
+</p>
 
 
 
