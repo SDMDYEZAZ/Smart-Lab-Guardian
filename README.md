@@ -22,6 +22,11 @@ The Smart Lab Guardian system is designed using the LPC2148 microcontroller as i
 - **Device 2 (LED2):** Indicates the status of the second controlled device.
 - **Buzzer:** Provides audible alerts during emergency conditions.
 
+<h2 align="center">Components</h2>
+<p align="center">
+  <img src="proimages/components.png" width="500"
+</p>
+
 ### ⚙️ Working Principle
 The input devices send signals to the LPC2148 microcontroller. Based on the received inputs and programmed logic, the microcontroller processes the information and controls the LCD, LEDs, and buzzer accordingly. The RTC provides time-related information for system operations.
 
