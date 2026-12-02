@@ -343,9 +343,11 @@ Flash Magic is used to upload the compiled firmware into the LPC2148 microcontro
 # LPC2148 Secure Access & Monitoring System
 
 ## System Flowchart
-<table align = "center">
-  
-```text
+
+<table align="center">
+<tr>
+<td>
+<pre>
               SYSTEM START
                    |
                    ▼
@@ -402,7 +404,9 @@ Flash Magic is used to upload the compiled firmware into the LPC2148 microcontro
                    │
                    ▼
            Repeat Monitoring
-```
+</pre>
+</td>
+</tr>
 </table>
 
 |==========================================================================|
