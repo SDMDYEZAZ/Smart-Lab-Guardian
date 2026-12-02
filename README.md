@@ -415,6 +415,7 @@ GitHub Markdown tables automatically have grid lines in the rendered README prev
 ## **🔧 Hardware Specifications**
 
 <div align="center">
+  
 | S.No. | Hardware Component | Specifications               |
 | ----- | ------------------ | ---------------------------- |
 | 1     | Microcontroller    | LPC2148 (ARM7TDMI-S, 32-bit) |
@@ -429,8 +430,11 @@ GitHub Markdown tables automatically have grid lines in the rendered README prev
 | 10    | Resistors          | 330 Ω                        |
 | 11    | Power Supply       | Regulated Power Supply       |
 
-## **💻 Software Specifications**
+</div>
 
+## **💻 Software Specifications**
+<div align="center">
+  
 | S.No. | Software / Tool | Purpose                           |
 | ----- | --------------- | --------------------------------- |
 | 1     | Keil µVision    | Embedded C Programming            |
