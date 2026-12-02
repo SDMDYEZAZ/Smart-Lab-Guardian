@@ -340,6 +340,10 @@ Flash Magic is used to upload the compiled firmware into the LPC2148 microcontro
 
 ## 🔄 Working Flowchart
 
+## 🔄 Working Flowchart
+
+<div align="center">
+
               SYSTEM START
                    │
                    ▼
@@ -396,8 +400,8 @@ Flash Magic is used to upload the compiled firmware into the LPC2148 microcontro
                    │
                    ▼
            Repeat Monitoring
-                   │
-                   └──────► Continue
+
+</div>
 
 
 
@@ -406,33 +410,36 @@ Flash Magic is used to upload the compiled firmware into the LPC2148 microcontro
 
 
 
-## 🔧 Hardware Specifications
+GitHub Markdown tables automatically have grid lines in the rendered README preview. Use this format:
 
-\<table align="center">   \<tr>     \<th>S.No.\</th>     \<th>Hardware Component\</th>     \<th>Specifications\</th>   \</tr>   \<tr>\<td align="center">1\</td>\<td>Microcontroller\</td>\<td>LPC2148 (ARM7TDMI-S, 32-bit)\</td>\</tr>   \<tr>\<td align="center">2\</td>\<td>RTC\</td>\<td>On-chip Real-Time Clock\</td>\</tr>   \<tr>\<td align="center">3\</td>\<td>LCD\</td>\<td>16×2 Alphanumeric LCD\</td>\</tr>   \<tr>\<td align="center">4\</td>\<td>Keypad\</td>\<td>4×4 Matrix Keypad\</td>\</tr>   \<tr>\<td align="center">5\</td>\<td>IR Receiver\</td>\<td>TSOP1738 (38 kHz)\</td>\</tr>   \<tr>\<td align="center">6\</td>\<td>IR Remote\</td>\<td>RC5 Protocol Compatible\</td>\</tr>   \<tr>\<td align="center">7\</td>\<td>Push Buttons\</td>\<td>2 (External Interrupts)\</td>\</tr>   \<tr>\<td align="center">8\</td>\<td>LEDs\</td>\<td>2 (Status Indication)\</td>\</tr>   \<tr>\<td align="center">9\</td>\<td>Buzzer\</td>\<td>Active Buzzer\</td>\</tr>   \<tr>\<td align="center">10\</td>\<td>Resistors\</td>\<td>330 Ω\</td>\</tr>   \<tr>\<td align="center">11\</td>\<td>Power Supply\</td>\<td>Regulated Power Supply\</td>\</tr> \</table>
+## **🔧 Hardware Specifications**
 
+<div align="center">
+| S.No. | Hardware Component | Specifications               |
+| ----- | ------------------ | ---------------------------- |
+| 1     | Microcontroller    | LPC2148 (ARM7TDMI-S, 32-bit) |
+| 2     | RTC                | On-chip Real-Time Clock      |
+| 3     | LCD                | 16×2 Alphanumeric LCD        |
+| 4     | Keypad             | 4×4 Matrix Keypad            |
+| 5     | IR Receiver        | TSOP1738 (38 kHz)            |
+| 6     | IR Remote          | RC5 Protocol Compatible      |
+| 7     | Push Buttons       | 2 (External Interrupts)      |
+| 8     | LEDs               | 2 (Status Indication)        |
+| 9     | Buzzer             | Active Buzzer                |
+| 10    | Resistors          | 330 Ω                        |
+| 11    | Power Supply       | Regulated Power Supply       |
 
+## **💻 Software Specifications**
 
-|==========================================================================|
-|==========================================================================|
+| S.No. | Software / Tool | Purpose                           |
+| ----- | --------------- | --------------------------------- |
+| 1     | Keil µVision    | Embedded C Programming            |
+| 2     | Proteus         | Circuit Design and Simulation     |
+| 3     | Flash Magic     | Microcontroller Programming       |
+| 4     | Embedded C      | Firmware Development              |
+| 5     | GitHub          | Project Hosting and Documentation |
 
-
-
-## 💻 Software Specifications
-
-\<table align="center">
-&#x20; \<tr>
-&#x20;   \<th>S.No.\</th>
-&#x20;   \<th>Software / Tool\</th>
-&#x20;   \<th>Purpose\</th>
-&#x20; \</tr>
-&#x20; \<tr>\<td align="center">1\</td>\<td>Keil µVision\</td>\<td>Embedded C Programming\</td>\</tr>
-&#x20; \<tr>\<td align="center">2\</td>\<td>Proteus\</td>\<td>Circuit Design and Simulation\</td>\</tr>
-&#x20; \<tr>\<td align="center">3\</td>\<td>Flash Magic\</td>\<td>Microcontroller Programming\</td>\</tr>
-&#x20; \<tr>\<td align="center">4\</td>\<td>Embedded C\</td>\<td>Firmware Development\</td>\</tr>
-&#x20; \<tr>\<td align="center">5\</td>\<td>GitHub\</td>\<td>Project Hosting and Documentation\</td>\</tr>
-\</table>
-
-
+</div>
 |==========================================================================|
 |==========================================================================|
 
